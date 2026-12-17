@@ -1,0 +1,9 @@
+local floating cases 240 max scaled error < 1e-12
+9 repeated-neighbour and single-angle tests passed
+rank-six example: base, split, joined (exact comparison)
+1003677/5488676
+519900973751781250463/1389374709457574941743
+42415292261354076894375131/69584399038134463875024642
+cube 48 orders checked; tan^2(t_H) < 1/32 < tan^2(t_G)
+Wagner 48 orders checked; tan^2(t_H) < 1/32 < tan^2(t_G)
+negative and double-root controls passed
